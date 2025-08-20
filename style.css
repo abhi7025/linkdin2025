@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+header {
+  padding: 15px 50px;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  color: #0a66c2;
+  font-weight: bold;
+}
+.logo span {
+  color: #000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+
+nav .btn {
+  border: 1px solid #0a66c2;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #0a66c2;
+  font-weight: bold;
+}
+
+.login-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+}
+
+.login-box {
+  max-width: 400px;
+}
+
+.login-box h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.google-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.microsoft-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.email-btn {
+  background: #0a66c2;
+  color: #fff;
+}
+
+.terms {
+  font-size: 12px;
+  margin-top: 10px;
+  color: #555;
+}
+
+.terms a {
+  color: #0a66c2;
+  text-decoration: none;
+}
+
+.join {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.join a {
+  color: #0a66c2;
+  font-weight: bold;
+}
+
+.illustration img {
+  max-width: 400px;
+}
